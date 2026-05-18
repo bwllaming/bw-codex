@@ -12,8 +12,8 @@ explicitly asks for local sandbox, extension, MCP, or repository tooling.
 ## Required Context
 
 - Read the relevant local docs before changing unfamiliar workblock behavior:
-  `docs/wb-authoring/*`, `docs/local-sandbox-architecture.md`, and
-  `docs/sandbox-local-services.md`.
+  `docs/architecture.md`, `docs/knowledge/README.md`,
+  `docs/knowledge/workblocks/*`, and `docs/sandbox-local-services.md`.
 - For platform-bound workblocks, query `bw_extension_state`,
   `bw_workblocks_list_synced`, and `bw_workblock_branch_status` before editing.
 - Prefer `bw_platform_pull` over manual reconstruction when remote drift may
